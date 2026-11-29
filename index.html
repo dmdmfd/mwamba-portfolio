@@ -3,370 +3,248 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mwamba Mulenga — Developer & Security Enthusiast</title>
-    <meta name="description" content="Mwamba Mulenga — CS student, Flutter developer, and cybersecurity enthusiast based in Zambia.">
-    <link rel="stylesheet" href="css/styles.css">
+    <title>Mwamba Mulenga — Software developer</title>
+    <meta name="description" content="Mwamba Mulenga is a final-year BSc Computer Science student at ZCAS University, Lusaka, seeking an internship or entry-level role.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f5c4c'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='14' font-family='sans-serif' fill='white'%3EMM%3C/text%3E%3C/svg%3E">
 </head>
 <body>
+    <a class="skip" href="#main">Skip to content</a>
 
-<!-- Custom cursor -->
-<div id="cursor-dot"></div>
-<div id="cursor-ring"></div>
-
-<!-- Background canvas -->
-<canvas id="bg-canvas"></canvas>
-<div id="scanlines"></div>
-
-<!-- Floating orbs -->
-<div class="orb orb-1"></div>
-<div class="orb orb-2"></div>
-<div class="orb orb-3"></div>
-
-<!-- ── Navigation ── -->
-<nav id="navbar">
-    <div class="nav-inner">
-        <a href="#hero" class="nav-logo">MM<span class="accent">.</span></a>
-        <ul class="nav-links" id="nav-menu">
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#certifications">Certs</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <button class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-controls="nav-menu" aria-expanded="false">
-            <span></span><span></span><span></span>
-        </button>
-    </div>
-</nav>
-
-<!-- ── Hero ── -->
-<section id="hero">
-    <div class="container hero-grid">
-        <div class="hero-content">
-            <div class="hero-badge">
-                <span class="status-dot"></span>
-                Open to opportunities
-            </div>
-            <h1 class="hero-name">Mwamba <span class="accent">Mulenga</span></h1>
-            <div class="hero-subtitle">
-                I build <span class="typing-text" id="typing-text"></span><span class="typing-cursor">|</span>
-            </div>
-            <p class="hero-desc">CS Student &nbsp;·&nbsp; Flutter Dev &nbsp;·&nbsp; Cybersecurity Enthusiast</p>
-            <div class="hero-cta">
-                <a href="#projects" class="btn btn-primary"><i class="fas fa-code"></i> Projects</a>
-                <a href="#contact" class="btn btn-secondary"><i class="fas fa-paper-plane"></i> Contact</a>
-                <a href="#" class="btn btn-outline" id="download-cv"><i class="fas fa-download"></i> CV</a>
-            </div>
-            <div class="hero-socials">
-                <a href="https://github.com/dmdmfd" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/mwamba-mulenga-83a515234/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="mailto:mwambamule06@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-            </div>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="#hero">Mwamba Mulenga</a>
+            <nav aria-label="Primary">
+                <ul class="nav-links">
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
         </div>
-        <div class="hero-visual">
-            <div class="profile-ring">
-                <img src="profile.jpg" alt="Mwamba Mulenga" class="profile-photo">
-                <div class="ring r1"></div>
-                <div class="ring r2"></div>
-            </div>
-            <div class="hero-stats">
-                <div class="stat-card glass"><span class="stat-n">2+</span><span class="stat-l">Years Coding</span></div>
-                <div class="stat-card glass"><span class="stat-n">8+</span><span class="stat-l">Projects</span></div>
-                <div class="stat-card glass"><span class="stat-n">10+</span><span class="stat-l">Technologies</span></div>
-            </div>
-        </div>
-    </div>
-    <a href="#about" class="scroll-hint" aria-label="Scroll down">
-        <i class="fas fa-chevron-down"></i>
-    </a>
-</section>
+    </header>
 
-<!-- ── About ── -->
-<section id="about" class="section">
-    <div class="container">
-        <div class="section-tag"><i class="fas fa-user"></i> Who I Am</div>
-        <h2 class="section-title">About <span class="accent">Me</span></h2>
-        <div class="about-grid">
-            <div class="about-photo-col">
-                <div class="about-img-wrap">
-                    <img src="profile.jpg" alt="Mwamba Mulenga" class="about-photo" loading="lazy">
-                    <div class="about-img-glow"></div>
+    <main id="main">
+        <section id="hero" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow">Open to internships and entry-level roles</p>
+                    <h1>Mwamba Mulenga</h1>
+                    <p class="pitch">Final-year BSc Computer Science student at ZCAS University, Lusaka, seeking an internship or entry-level role.</p>
+                    <div class="actions">
+                        <a class="btn btn-primary" href="#projects">View projects</a>
+                        <a class="btn btn-secondary" href="docs/Mwamba_Mulenga_Updated_CV.pdf" download="Mwamba_Mulenga_CV.pdf">Download CV</a>
+                        <a class="btn btn-ghost" href="#contact">Contact</a>
+                    </div>
                 </div>
-                <div class="about-stats">
-                    <div class="stat-card glass"><span class="stat-n">2+</span><span class="stat-l">Years Coding</span></div>
-                    <div class="stat-card glass"><span class="stat-n">8+</span><span class="stat-l">Projects Built</span></div>
-                    <div class="stat-card glass"><span class="stat-n">10+</span><span class="stat-l">Technologies</span></div>
-                </div>
+                <img class="portrait" src="profile.jpg" width="600" height="800" alt="Portrait of Mwamba Mulenga">
             </div>
-            <div class="about-text-col">
-                <p>I'm a <strong>Computer Science student</strong> at ZCAS University with a deep passion for <span class="accent">mobile application development</span> and <span class="accent">cybersecurity</span>. I thrive at the intersection of building elegant user experiences and understanding how to protect them.</p>
-                <p>My journey in tech started with curiosity about how digital systems work — which led me to both building cross-platform apps with <strong>Flutter</strong> and exploring network security with <strong>Kali Linux</strong> and <strong>Wireshark</strong>.</p>
-                <div class="about-details">
-                    <div class="detail-item"><i class="fas fa-graduation-cap"></i><div><span class="dl">Education</span><span class="dv">IT &amp; Software Dev — ZCAS University</span></div></div>
-                    <div class="detail-item"><i class="fas fa-map-marker-alt"></i><div><span class="dl">Location</span><span class="dv">Zambia</span></div></div>
-                    <div class="detail-item"><i class="fas fa-envelope"></i><div><span class="dl">Email</span><span class="dv">mwambamule06@gmail.com</span></div></div>
-                    <div class="detail-item"><i class="fas fa-rocket"></i><div><span class="dl">Focus</span><span class="dv">Flutter Dev &amp; Cybersecurity</span></div></div>
-                </div>
-                <a href="#contact" class="btn btn-primary">Let's Connect <i class="fas fa-arrow-right"></i></a>
-            </div>
-        </div>
-    </div>
-</section>
+        </section>
 
-<!-- ── Skills ── -->
-<section id="skills" class="section section-alt">
-    <div class="container">
-        <div class="section-tag"><i class="fas fa-code"></i> What I Know</div>
-        <h2 class="section-title">My <span class="accent">Skills</span></h2>
-        <div class="skills-grid">
-            <div class="skill-card glass">
-                <div class="skill-icon"><i class="fas fa-code"></i></div>
-                <h3>Languages</h3>
-                <div class="skill-bars">
-                    <div class="skill-row"><div class="skill-row-top"><span>Python</span><span class="skill-pct">0%</span></div><div class="bar"><div class="bar-fill" data-width="85"></div></div></div>
-                    <div class="skill-row"><div class="skill-row-top"><span>Dart</span><span class="skill-pct">0%</span></div><div class="bar"><div class="bar-fill" data-width="80"></div></div></div>
-                    <div class="skill-row"><div class="skill-row-top"><span>JavaScript</span><span class="skill-pct">0%</span></div><div class="bar"><div class="bar-fill" data-width="70"></div></div></div>
-                    <div class="skill-row"><div class="skill-row-top"><span>Java</span><span class="skill-pct">0%</span></div><div class="bar"><div class="bar-fill" data-width="65"></div></div></div>
-                    <div class="skill-row"><div class="skill-row-top"><span>SQL</span><span class="skill-pct">0%</span></div><div class="bar"><div class="bar-fill" data-width="75"></div></div></div>
-                </div>
-            </div>
-            <div class="skill-card glass">
-                <div class="skill-icon"><i class="fas fa-layer-group"></i></div>
-                <h3>Frameworks &amp; Tools</h3>
-                <div class="tags">
-                    <span class="tag">Flutter</span><span class="tag">Firebase</span><span class="tag">Git &amp; GitHub</span><span class="tag">Linux</span><span class="tag">GNS3</span><span class="tag">MySQL</span><span class="tag">Android Studio</span><span class="tag">VS Code</span>
-                </div>
-            </div>
-            <div class="skill-card glass">
-                <div class="skill-icon sec"><i class="fas fa-shield-alt"></i></div>
-                <h3>Security &amp; Networking</h3>
-                <div class="tags">
-                    <span class="tag sec">Kali Linux</span><span class="tag sec">Wireshark</span><span class="tag sec">Network Analysis</span><span class="tag sec">Wireless Security</span><span class="tag sec">Troubleshooting</span>
-                </div>
-            </div>
-            <div class="skill-card glass">
-                <div class="skill-icon soft"><i class="fas fa-users"></i></div>
-                <h3>Soft Skills</h3>
-                <div class="tags">
-                    <span class="tag soft">Problem Solving</span><span class="tag soft">Team Collaboration</span><span class="tag soft">Communication</span><span class="tag soft">Project Management</span><span class="tag soft">Critical Thinking</span>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
+        <section id="projects" class="section" aria-labelledby="projects-title">
+            <div class="container">
+                <h2 id="projects-title">Selected work</h2>
+                <div class="project-grid">
+                    <article class="card">
+                        <div class="visual" role="img" aria-label="Illustration of a checkout screen with line items and a total">
+                            <svg viewBox="0 0 320 180" aria-hidden="true">
+                                <rect width="320" height="180" fill="#e7f3ef"/>
+                                <rect x="28" y="24" width="264" height="132" rx="14" fill="#fff" stroke="#cfe3db"/>
+                                <rect x="46" y="42" width="92" height="10" rx="5" fill="#0f5c4c"/>
+                                <rect x="46" y="66" width="168" height="8" rx="4" fill="#e4eeea"/>
+                                <rect x="46" y="84" width="148" height="8" rx="4" fill="#e4eeea"/>
+                                <rect x="46" y="102" width="120" height="8" rx="4" fill="#e4eeea"/>
+                                <rect x="196" y="122" width="76" height="18" rx="9" fill="#0f5c4c"/>
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3>Smart POS with E-Invoicing</h3>
+                            <p>Offline-first checkout, receipts, mobile money and ZRA e-invoicing.</p>
+                            <ul class="tags" aria-label="Technologies">
+                                <li>Flutter</li>
+                                <li>Python</li>
+                                <li>Node.js</li>
+                                <li>Supabase</li>
+                            </ul>
+                            <p class="card-links"><a href="https://github.com/dmdmfd/POS-system" target="_blank" rel="noopener noreferrer">Repo</a></p>
+                        </div>
+                    </article>
 
-<!-- ── Projects ── -->
-<section id="projects" class="section">
-    <div class="container">
-        <div class="section-tag"><i class="fas fa-layer-group"></i> What I've Built</div>
-        <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
-        <div class="projects-grid">
-            <div class="project-card glass">
-                <div class="card-overlay"><span><i class="fab fa-github"></i> View Project</span></div>
-                <div class="project-thumb flutter-proj"><i class="fas fa-user-shield"></i></div>
-                <div class="project-body">
-                    <div class="ptags"><span class="ptag">Flutter</span><span class="ptag">Dart</span><span class="ptag">Facial Recognition</span><span class="ptag">Firebase</span></div>
-                    <h3>QuizGuard</h3>
-                    <p>A university application built to prevent academic dishonesty. Uses facial recognition and secure session management to monitor students in real time during online assessments.</p>
-                    <a href="https://github.com/dmdmfd" target="_blank" rel="noopener noreferrer" class="link-btn"><i class="fab fa-github"></i> GitHub</a>
-                </div>
-            </div>
-            <div class="project-card glass">
-                <div class="card-overlay"><span><i class="fab fa-github"></i> View Project</span></div>
-                <div class="project-thumb security-proj"><i class="fas fa-film"></i></div>
-                <div class="project-body">
-                    <div class="ptags"><span class="ptag">Flutter</span><span class="ptag">Dart</span><span class="ptag">TMDB API</span></div>
-                    <h3>CineVault</h3>
-                    <p>A cross-platform movie and TV discovery app built with Flutter and Dart. Integrates the TMDB API to fetch and display real-time media data with a clean, responsive UI.</p>
-                    <a href="https://github.com/dmdmfd" target="_blank" rel="noopener noreferrer" class="link-btn"><i class="fab fa-github"></i> GitHub</a>
-                </div>
-            </div>
-            <div class="project-card glass">
-                <div class="card-overlay"><span><i class="fab fa-github"></i> View Project</span></div>
-                <div class="project-thumb db-proj"><i class="fas fa-cash-register"></i></div>
-                <div class="project-body">
-                    <div class="ptags"><span class="ptag">Flutter</span><span class="ptag">MySQL</span><span class="ptag">Python</span></div>
-                    <h3>Point of Sale System</h3>
-                    <p>A desktop/mobile POS application handling transaction processing, inventory logic, and database management. Built for real-world retail and business use cases.</p>
-                    <a href="https://github.com/dmdmfd" target="_blank" rel="noopener noreferrer" class="link-btn"><i class="fab fa-github"></i> GitHub</a>
-                </div>
-            </div>
-            <div class="project-card glass">
-                <div class="card-overlay"><span><i class="fab fa-github"></i> View Project</span></div>
-                <div class="project-thumb proj-indigo"><i class="fas fa-lock"></i></div>
-                <div class="project-body">
-                    <div class="ptags"><span class="ptag">Flutter</span><span class="ptag">Dart</span><span class="ptag">Encryption</span></div>
-                    <h3>Student Auth System</h3>
-                    <p>A secure login and authentication platform focused on credential encryption and session handling — designed for institutional use with strong security fundamentals.</p>
-                    <a href="https://github.com/dmdmfd" target="_blank" rel="noopener noreferrer" class="link-btn"><i class="fab fa-github"></i> GitHub</a>
-                </div>
-            </div>
-            <div class="project-card glass">
-                <div class="card-overlay"><span><i class="fab fa-github"></i> View Project</span></div>
-                <div class="project-thumb proj-amber"><i class="fas fa-fire-alt"></i></div>
-                <div class="project-body">
-                    <div class="ptags"><span class="ptag">Sophos</span><span class="ptag">Networking</span><span class="ptag">Starlink</span></div>
-                    <h3>Sophos Firewall Deployment</h3>
-                    <p>Technical planning and deployment of a Sophos Firewall for an office network — implementing content filtering, traffic regulation, and securing a Starlink gateway.</p>
-                    <a href="https://github.com/dmdmfd" target="_blank" rel="noopener noreferrer" class="link-btn"><i class="fab fa-github"></i> GitHub</a>
-                </div>
-            </div>
-            <div class="project-card glass">
-                <div class="card-overlay"><span><i class="fab fa-github"></i> View Project</span></div>
-                <div class="project-thumb proj-blue"><i class="fas fa-database"></i></div>
-                <div class="project-body">
-                    <div class="ptags"><span class="ptag">Python</span><span class="ptag">MySQL</span><span class="ptag">Data Migration</span></div>
-                    <h3>Financial DB Migration</h3>
-                    <p>Managed the technical migration of financial databases and loan management software, ensuring complete data integrity and zero downtime throughout the transition process.</p>
-                    <a href="https://github.com/dmdmfd" target="_blank" rel="noopener noreferrer" class="link-btn"><i class="fab fa-github"></i> GitHub</a>
-                </div>
-            </div>
-        </div>
-        <div class="section-footer">
-            <a href="https://github.com/dmdmfd" target="_blank" rel="noopener noreferrer" class="btn btn-outline"><i class="fab fa-github"></i> View All on GitHub</a>
-        </div>
-    </div>
-</section>
+                    <article class="card">
+                        <div class="visual" role="img" aria-label="Illustration of a phone scanning a skin sample on the device">
+                            <svg viewBox="0 0 320 180" aria-hidden="true">
+                                <rect width="320" height="180" fill="#e7f3ef"/>
+                                <rect x="118" y="22" width="84" height="136" rx="14" fill="#fff" stroke="#cfe3db"/>
+                                <circle cx="160" cy="86" r="28" fill="none" stroke="#0f5c4c" stroke-width="3"/>
+                                <circle cx="160" cy="86" r="8" fill="#0f5c4c"/>
+                                <rect x="146" y="32" width="28" height="4" rx="2" fill="#cfe3db"/>
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3>Dermacura AI</h3>
+                            <p>On-device classification of seven skin conditions, offline.</p>
+                            <ul class="tags" aria-label="Technologies">
+                                <li>Flutter</li>
+                                <li>Python</li>
+                                <li>TensorFlow Lite</li>
+                            </ul>
+                        </div>
+                    </article>
 
-<!-- ── Experience ── -->
-<section id="experience" class="section section-alt">
-    <div class="container">
-        <div class="section-tag"><i class="fas fa-stream"></i> My Journey</div>
-        <h2 class="section-title">Experience &amp; <span class="accent">Education</span></h2>
-        <div class="timeline">
-            <div class="tl-item">
-                <div class="tl-dot"></div>
-                <div class="tl-content glass">
-                    <span class="tl-date"><i class="fas fa-calendar-alt"></i> 2023 – 2027 (Expected)</span>
-                    <h3>BSc Information Technology &amp; Software Development</h3>
-                    <span class="tl-sub"><i class="fas fa-university"></i> ZCAS University, Zambia</span>
-                    <p>Studying core CS disciplines including algorithms, data structures, operating systems, computer networks, and software engineering. Building applied projects across mobile development and cybersecurity throughout the programme.</p>
-                    <div class="ptags"><span class="ptag">Algorithms</span><span class="ptag">Networking</span><span class="ptag">Software Engineering</span><span class="ptag">Database Systems</span></div>
-                </div>
-            </div>
-            <div class="tl-item">
-                <div class="tl-dot"></div>
-                <div class="tl-content glass">
-                    <span class="tl-date"><i class="fas fa-calendar-alt"></i> 2023 – Present</span>
-                    <h3>Flutter Mobile Development</h3>
-                    <span class="tl-sub"><i class="fas fa-mobile-alt"></i> Independent Projects</span>
-                    <p>Designed and shipped multiple cross-platform apps using Flutter and Dart — including QuizGuard, CineVault, and a full Point of Sale system. Integrated Firebase for real-time data, authentication, and cloud functions.</p>
-                    <div class="ptags"><span class="ptag">Flutter</span><span class="ptag">Dart</span><span class="ptag">Firebase</span><span class="ptag">TMDB API</span></div>
-                </div>
-            </div>
-            <div class="tl-item">
-                <div class="tl-dot"></div>
-                <div class="tl-content glass">
-                    <span class="tl-date"><i class="fas fa-calendar-alt"></i> 2024 – Present</span>
-                    <h3>Cybersecurity &amp; Network Engineering</h3>
-                    <span class="tl-sub"><i class="fas fa-shield-alt"></i> Security Projects &amp; Research</span>
-                    <p>Hands-on work in penetration testing, firewall deployment (Sophos / Starlink), and network simulation with GNS3. Developed a CompTIA Security+ preparation framework covering threat analysis, cryptography, and AI in defensive operations.</p>
-                    <div class="ptags"><span class="ptag">Kali Linux</span><span class="ptag">Wireshark</span><span class="ptag">GNS3</span><span class="ptag">Sophos Firewall</span></div>
-                </div>
-            </div>
-            <div class="tl-item">
-                <div class="tl-dot"></div>
-                <div class="tl-content glass">
-                    <span class="tl-date"><i class="fas fa-calendar-alt"></i> 2024 – Present</span>
-                    <h3>Linux System Administration &amp; Python Automation</h3>
-                    <span class="tl-sub"><i class="fas fa-terminal"></i> Systems &amp; Infrastructure</span>
-                    <p>Extensive work with Ubuntu in virtualized environments — managing kernel updates, resolving dependencies, and optimizing performance in VirtualBox. Applied Python scripting for backend automation and data processing.</p>
-                    <div class="ptags"><span class="ptag">Ubuntu</span><span class="ptag">VirtualBox</span><span class="ptag">Python</span><span class="ptag">MySQL</span></div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
+                    <article class="card">
+                        <div class="visual" role="img" aria-label="Illustration of a property listing with a building and a price">
+                            <svg viewBox="0 0 320 180" aria-hidden="true">
+                                <rect width="320" height="180" fill="#e7f3ef"/>
+                                <rect x="48" y="78" width="70" height="62" fill="#fff" stroke="#cfe3db"/>
+                                <rect x="118" y="48" width="78" height="92" fill="#fff" stroke="#cfe3db"/>
+                                <rect x="196" y="66" width="76" height="74" fill="#fff" stroke="#cfe3db"/>
+                                <rect x="140" y="70" width="16" height="16" fill="#0f5c4c"/>
+                                <rect x="164" y="70" width="16" height="16" fill="#d7ebe4"/>
+                                <rect x="140" y="94" width="16" height="16" fill="#d7ebe4"/>
+                                <rect x="164" y="94" width="16" height="16" fill="#0f5c4c"/>
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3>Luma Property</h3>
+                            <p>Real-estate prototype with role-based sign-in.</p>
+                            <ul class="tags" aria-label="Technologies">
+                                <li>Firebase</li>
+                                <li>Next.js</li>
+                                <li>JavaScript</li>
+                            </ul>
+                        </div>
+                    </article>
 
-<!-- ── Certifications ── -->
-<section id="certifications" class="section">
-    <div class="container">
-        <div class="section-tag"><i class="fas fa-certificate"></i> Credentials</div>
-        <h2 class="section-title">Certs &amp; <span class="accent">Achievements</span></h2>
-        <div class="certs-grid">
-            <div class="cert-card glass">
-                <div class="cert-icon"><i class="fas fa-shield-alt"></i></div>
-                <div class="cert-info">
-                    <h3>CompTIA Security+ (SY0-701)</h3>
-                    <span class="cert-issuer">CompTIA — In Progress</span>
-                    <span class="cert-date">2024 – Present</span>
+                    <article class="card">
+                        <div class="visual" role="img" aria-label="Illustration of an attendance list with checked rows">
+                            <svg viewBox="0 0 320 180" aria-hidden="true">
+                                <rect width="320" height="180" fill="#e7f3ef"/>
+                                <rect x="46" y="32" width="228" height="116" rx="14" fill="#fff" stroke="#cfe3db"/>
+                                <circle cx="74" cy="64" r="8" fill="#0f5c4c"/>
+                                <rect x="96" y="58" width="140" height="8" rx="4" fill="#e4eeea"/>
+                                <circle cx="74" cy="92" r="8" fill="#0f5c4c"/>
+                                <rect x="96" y="86" width="120" height="8" rx="4" fill="#e4eeea"/>
+                                <circle cx="74" cy="120" r="8" fill="none" stroke="#0f5c4c" stroke-width="2"/>
+                                <rect x="96" y="114" width="100" height="8" rx="4" fill="#e4eeea"/>
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3>Attendance Tracker</h3>
+                            <p>Local attendance storage, date filters and summaries.</p>
+                            <ul class="tags" aria-label="Technologies">
+                                <li>Flutter</li>
+                                <li>SQLite</li>
+                            </ul>
+                        </div>
+                    </article>
                 </div>
-            </div>
-            <div class="cert-card glass">
-                <div class="cert-icon"><i class="fas fa-fire-alt"></i></div>
-                <div class="cert-info">
-                    <h3>Sophos Firewall Certified</h3>
-                    <span class="cert-issuer">Sophos</span>
-                    <span class="cert-date">2024</span>
-                </div>
-            </div>
-            <div class="cert-card glass">
-                <div class="cert-icon"><i class="fas fa-terminal"></i></div>
-                <div class="cert-info">
-                    <h3>Linux System Administration</h3>
-                    <span class="cert-issuer">Self-Directed · Ubuntu &amp; VirtualBox</span>
-                    <span class="cert-date">2024</span>
-                </div>
-            </div>
-            <div class="cert-card glass">
-                <div class="cert-icon"><i class="fas fa-graduation-cap"></i></div>
-                <div class="cert-info">
-                    <h3>BSc IT &amp; Software Development</h3>
-                    <span class="cert-issuer">ZCAS University — Ongoing</span>
-                    <span class="cert-date">2023 – 2027</span>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
 
-<!-- ── Contact ── -->
-<section id="contact" class="section section-alt">
-    <div class="container">
-        <div class="section-tag"><i class="fas fa-envelope"></i> Let's Talk</div>
-        <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
-        <div class="contact-grid">
-            <div class="contact-info">
-                <p class="contact-intro">Have a project idea, want to collaborate, or just want to say hi? I'd love to hear from you.</p>
-                <div class="contact-links">
-                    <a href="mailto:mwambamule06@gmail.com" class="contact-link glass"><i class="fas fa-envelope"></i><div><span class="cl-l">Email</span><span class="cl-v">mwambamule06@gmail.com</span></div></a>
-                    <a href="https://github.com/dmdmfd" target="_blank" rel="noopener noreferrer" class="contact-link glass"><i class="fab fa-github"></i><div><span class="cl-l">GitHub</span><span class="cl-v">github.com/dmdmfd</span></div></a>
-                    <a href="https://www.linkedin.com/in/mwamba-mulenga-83a515234/" target="_blank" rel="noopener noreferrer" class="contact-link glass"><i class="fab fa-linkedin"></i><div><span class="cl-l">LinkedIn</span><span class="cl-v">Mwamba Mulenga</span></div></a>
+                <div class="more">
+                    <h3 class="more-title">More projects</h3>
+                    <ul class="more-list">
+                        <li>
+                            <div>
+                                <h3>FarmGuard</h3>
+                                <p>Livestock and farm-management concept, still in progress.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div>
+                                <h3>Cancer screening concept</h3>
+                                <p>Phone-based early-screening support. Not a diagnostic tool.</p>
+                            </div>
+                            <a href="https://github.com/dmdmfd/CancerGuard-AI" target="_blank" rel="noopener noreferrer">Repo</a>
+                        </li>
+                    </ul>
                 </div>
             </div>
-            <form class="contact-form glass" id="contact-form" name="contact" data-netlify="true" netlify-honeypot="bot-field">
-                <input type="hidden" name="form-name" value="contact">
-                <input type="hidden" name="bot-field" style="display:none">
-                <div class="form-group"><label for="cf-name">Name</label><input type="text" id="cf-name" name="name" placeholder="Your name" required autocomplete="name"></div>
-                <div class="form-group"><label for="cf-email">Email</label><input type="email" id="cf-email" name="email" placeholder="your@email.com" required autocomplete="email"></div>
-                <div class="form-group"><label for="cf-subject">Subject</label><input type="text" id="cf-subject" name="subject" placeholder="What's this about?"></div>
-                <div class="form-group"><label for="cf-message">Message</label><textarea id="cf-message" name="message" rows="4" placeholder="Tell me about your project or idea..." required></textarea></div>
-                <button type="submit" class="btn btn-primary btn-full"><i class="fas fa-paper-plane"></i> Send Message</button>
-                <div id="form-status" class="form-status" aria-live="polite"></div>
-            </form>
-        </div>
-    </div>
-</section>
+        </section>
 
-<!-- ── Footer ── -->
-<footer id="footer">
-    <div class="container footer-inner">
-        <span class="footer-logo">MM<span class="accent">.</span></span>
-        <span class="footer-copy">© 2026 Mwamba Mulenga · Lusaka, Zambia</span>
-        <div class="footer-socials">
-            <a href="https://github.com/dmdmfd" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/mwamba-mulenga-83a515234/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-            <a href="mailto:mwambamule06@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-        </div>
-    </div>
-</footer>
+        <section id="about" class="section section-quiet" aria-labelledby="about-title">
+            <div class="container narrow">
+                <h2 id="about-title">About</h2>
+                <p>I build mobile apps and small backend systems, from offline-first point of sale to on-device machine learning. I am a final-year BSc Computer Science student at ZCAS University, Lusaka.</p>
+                <p>I am looking for an internship or an entry-level role in software, mobile or backend work. I am based in Lusaka and can be reached at <a href="mailto:mwambamule06@gmail.com">mwambamule06@gmail.com</a>.</p>
+            </div>
+        </section>
 
-<button id="back-top" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
-<script src="js/script.js"></script>
+        <section id="skills" class="section" aria-labelledby="skills-title">
+            <div class="container">
+                <h2 id="skills-title">Skills</h2>
+                <ul class="skill-row">
+                    <li>Flutter/Dart</li>
+                    <li>Python</li>
+                    <li>FastAPI/Flask</li>
+                    <li>Firebase</li>
+                    <li>Supabase</li>
+                    <li>MySQL/SQLite</li>
+                    <li>Networking</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contact" class="section section-quiet" aria-labelledby="contact-title">
+            <div class="container contact-grid">
+                <div>
+                    <h2 id="contact-title">Contact</h2>
+                    <p>For an internship, an entry-level role, or a project conversation, send a message or use the links below.</p>
+                    <ul class="contact-links">
+                        <li><a href="mailto:mwambamule06@gmail.com">mwambamule06@gmail.com</a></li>
+                        <li><a href="https://github.com/dmdmfd" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                        <li><a href="https://www.linkedin.com/in/mwamba-mulenga-83a515234/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                    </ul>
+                    <h3 class="docs-title">Documents</h3>
+                    <ul class="doc-links">
+                        <li><a href="docs/Mwamba_Mulenga_Updated_CV.pdf" download="Mwamba_Mulenga_CV.pdf">Curriculum vitae (PDF)</a></li>
+                        <li><a href="docs/Mwamba_Mulenga_Personal_Portfolio.docx" download>Career portfolio (Word)</a></li>
+                        <li><a href="docs/Mwamba_Mulenga_Master_Cover_Letter.docx" download>Cover letter (Word)</a></li>
+                        <li><a href="docs/Mwamba_Mulenga_Skills_Project_Matrix.docx" download>Skills and project matrix (Word)</a></li>
+                    </ul>
+                </div>
+
+                <form id="contact-form" class="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+                    <p class="hp">
+                        <label for="bot-field">Leave this field empty</label>
+                        <input id="bot-field" name="bot-field" type="text" tabindex="-1" autocomplete="off">
+                    </p>
+                    <input type="hidden" name="form-name" value="contact">
+                    <div class="field">
+                        <label for="cf-name">Name</label>
+                        <input id="cf-name" name="name" type="text" autocomplete="name" required>
+                    </div>
+                    <div class="field">
+                        <label for="cf-email">Email</label>
+                        <input id="cf-email" name="email" type="email" autocomplete="email" required>
+                    </div>
+                    <div class="field">
+                        <label for="cf-subject">Subject</label>
+                        <input id="cf-subject" name="subject" type="text" autocomplete="off">
+                    </div>
+                    <div class="field">
+                        <label for="cf-message">Message</label>
+                        <textarea id="cf-message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button class="btn btn-primary" type="submit">Send message</button>
+                    <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© 2026 Mwamba Mulenga · Lusaka, Zambia</p>
+            <ul class="footer-links">
+                <li><a href="https://github.com/dmdmfd" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                <li><a href="https://www.linkedin.com/in/mwamba-mulenga-83a515234/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                <li><a href="mailto:mwambamule06@gmail.com">Email</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
 </body>
 </html>
