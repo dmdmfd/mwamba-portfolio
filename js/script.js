@@ -305,7 +305,11 @@
     if (!btn) return;
 
     window.addEventListener('scroll', () => {
-        btn.classList.toggle('visible', window.scrollY > 400);
+        const show = window.scrollY > 400;
+        btn.classList.toggle('visible', show);
+        // Focus would otherwise stay here while the button fades and then
+        // drops out of the tab order.
+        if (!show && document.activeElement === btn) btn.blur();
     }, { passive: true });
 
     btn.addEventListener('click', () => {
