@@ -1,0 +1,18 @@
+# Static site. Netlify serves the repository root; there is no build step.
+# The build command is left unset so a command configured in the Netlify UI
+# is not cleared.
+[build]
+  publish = "."
+
+# The showcase page keeps its script, stylesheet, portrait, CV, and documents
+# on this origin. Source Sans 3 is loaded from Google Fonts. The favicon is a
+# data URI. The contact form is posted to this origin with fetch. There is no
+# icon CDN and no inline style, so those sources stay closed.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=()"
+    Content-Security-Policy = "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'"
