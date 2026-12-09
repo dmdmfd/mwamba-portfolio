@@ -10,6 +10,8 @@
     --danger: #8f1d1d;
     --danger-bg: #fdecec;
     --ok-bg: #e5f5ef;
+    /* Field edge: 4.5:1 on the form background and 4.8:1 on the white fill. */
+    --field-border: #76716a;
     --shadow: 0 1px 2px rgba(28, 25, 23, 0.04);
     --font: "Source Sans 3", "Segoe UI", sans-serif;
     --max: 1040px;
@@ -399,7 +401,7 @@ h3 {
     font: inherit;
     color: var(--ink);
     background: var(--surface);
-    border: 1px solid #cfc8bc;
+    border: 1px solid var(--field-border);
     border-radius: 10px;
     padding: 10px 12px;
     min-height: 44px;
