@@ -5,6 +5,12 @@
 
     form.addEventListener("submit", function (event) {
         event.preventDefault();
+        // required counts spaces as filled, so a blank name or message was
+        // posted and shown as sent.
+        ["cf-name", "cf-email", "cf-subject", "cf-message"].forEach(function (id) {
+            var field = document.getElementById(id);
+            if (field) field.value = field.value.trim();
+        });
         if (!form.checkValidity()) {
             form.reportValidity();
             return;
