@@ -12,6 +12,9 @@
 
         var button = form.querySelector('button[type="submit"]');
         var original = button.textContent;
+        // Disabling the focused button sends focus to the page. Restore it
+        // when the request ends, unless the visitor has already moved on.
+        var restoreFocus = document.activeElement === button;
         button.disabled = true;
         button.textContent = "Sending…";
         status.textContent = "";
@@ -37,6 +40,9 @@
             .finally(function () {
                 button.disabled = false;
                 button.textContent = original;
+                if (restoreFocus && document.activeElement === document.body) {
+                    button.focus({ focusVisible: true });
+                }
             });
     });
 })();
