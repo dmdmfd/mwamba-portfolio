@@ -12,4 +12,4 @@ A static personal site. Netlify can serve the repository root as-is.
 
 ## Contact form
 
-The form is a Netlify Form named `contact`. It posts with JavaScript and shows success only when the response is OK. Without JavaScript it still submits as POST.
+The form is a Netlify Form named `contact`. It posts with JavaScript and shows success only when the response is OK. A request that never finishes is stopped so the form can be tried again. Without JavaScript it still submits as POST.

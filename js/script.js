@@ -17,10 +17,13 @@
         status.textContent = "";
         status.className = "form-status";
 
+        // A request that never finishes never reaches finally, so the button
+        // stayed disabled on "Sending…". Stop it and show the same failure.
         fetch("/", {
             method: "POST",
             headers: { "Content-Type": "application/x-www-form-urlencoded" },
-            body: new URLSearchParams(new FormData(form)).toString()
+            body: new URLSearchParams(new FormData(form)).toString(),
+            signal: AbortSignal.timeout(20000)
         })
             .then(function (response) {
                 if (!response.ok) {
