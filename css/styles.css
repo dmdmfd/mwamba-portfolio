@@ -199,7 +199,7 @@ h3 {
     color: var(--accent-ink);
 }
 
-.btn-primary:hover {
+.btn-primary:not(:disabled):hover {
     background: #0c4c3f;
 }
 
@@ -210,10 +210,16 @@ h3 {
     border-color: var(--line);
 }
 
-.btn-secondary:hover,
-.btn-ghost:hover {
+.btn-secondary:not(:disabled):hover,
+.btn-ghost:not(:disabled):hover {
     border-color: var(--accent);
     color: var(--accent);
+}
+
+.btn:disabled {
+    cursor: not-allowed;
+    background: #3a675c;
+    color: var(--accent-ink);
 }
 
 .portrait {
