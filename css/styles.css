@@ -333,8 +333,10 @@ h3 {
     border-bottom: 1px solid var(--line);
 }
 
-.more-list h3 {
+.more-list h4 {
     font-size: 1.05rem;
+    margin-top: 0;
+    margin-bottom: 6px;
 }
 
 .more-list p {
