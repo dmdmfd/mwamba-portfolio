@@ -69,6 +69,10 @@ a:hover {
     transform: none;
 }
 
+#main:focus {
+    outline: none;
+}
+
 .container {
     width: min(var(--max), calc(100% - 40px));
     margin-inline: auto;
